@@ -1,0 +1,4 @@
+#pragma once
+
+#define GIT_HASH_BOARD "@GIT_SHA_BOARD@"
+#define GIT_USER_NAME "@GIT_USER_NAME@"

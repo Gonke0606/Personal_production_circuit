@@ -1,0 +1,10 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/Users/wakabayashikengo/robotech/circuit_lecture_automn/firmware/correct/firmware.design_lecture/CubeMX/startup_stm32f413xx.s
+
